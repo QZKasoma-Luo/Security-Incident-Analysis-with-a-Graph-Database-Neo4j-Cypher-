@@ -1,0 +1,4 @@
+proc_id,fe_id,file_path
+p_rclone,fe1,\\\\FILE-SRV-01\\share\\payroll\\Q1_payroll.xlsx
+p_rclone,fe2,\\\\FILE-SRV-01\\share\\hr\\employees.csv
+p_psql,fe3,/var/backups/payrollpulse/db_dump.sql

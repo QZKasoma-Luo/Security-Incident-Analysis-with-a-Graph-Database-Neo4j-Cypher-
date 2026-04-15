@@ -1,0 +1,5 @@
+host_id,name,os,subnet
+h_wks01,WKS-FIN-01,Windows 11,10.0.10.0/24
+h_wks02,WKS-HR-02,Windows 11,10.0.20.0/24
+h_filesrv,FILE-SRV-01,Windows Server 2022,10.0.30.0/24
+h_db,DB-SRV-01,Ubuntu 22.04,10.0.40.0/24

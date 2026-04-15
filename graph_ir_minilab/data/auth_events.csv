@@ -1,0 +1,6 @@
+auth_id,ts,type,result
+auth1,2026-02-12 09:05:00,O365_LOGIN,success
+auth2,2026-02-12 09:12:00,VPN_LOGIN,success
+auth3,2026-02-12 09:40:00,OAUTH_TOKEN,success
+auth4,2026-02-12 09:28:00,SMB_AUTH,success
+auth5,2026-02-12 09:36:00,SSH_LOGIN,success

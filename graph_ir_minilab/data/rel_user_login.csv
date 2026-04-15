@@ -1,0 +1,5 @@
+user_id,host_id,ts,method
+u_alex,h_wks01,2026-02-12 09:05:00,O365
+u_alex,h_wks01,2026-02-12 09:12:00,VPN
+u_alex,h_filesrv,2026-02-12 09:28:00,SMB
+u_alex,h_db,2026-02-12 09:36:00,SSH

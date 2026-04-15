@@ -1,0 +1,6 @@
+proc_id,name,hash
+p_outlook,OUTLOOK.EXE,sha256:aaa111
+p_chrome,chrome.exe,sha256:bbb222
+p_powershell,powershell.exe,sha256:ccc333
+p_rclone,rclone.exe,sha256:ddd444
+p_psql,psql,sha256:eee555

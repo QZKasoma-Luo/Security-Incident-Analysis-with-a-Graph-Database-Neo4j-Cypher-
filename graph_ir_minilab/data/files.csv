@@ -1,0 +1,4 @@
+file_path,sensitivity
+\\\\FILE-SRV-01\\share\\payroll\\Q1_payroll.xlsx,high
+\\\\FILE-SRV-01\\share\\hr\\employees.csv,medium
+/var/backups/payrollpulse/db_dump.sql,high

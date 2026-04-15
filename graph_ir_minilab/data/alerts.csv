@@ -1,0 +1,4 @@
+alert_id,ts,severity,rule
+a1,2026-02-12 09:18:00,high,Suspicious PowerShell Download
+a2,2026-02-12 09:33:00,critical,Large File Read From Payroll Share
+a3,2026-02-12 09:41:00,high,Unusual OAuth Token Issuance
